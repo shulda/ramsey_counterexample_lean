@@ -1,0 +1,62 @@
+name: Lean CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Build, test and audit Lean
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check imports and proof sources
+        run: python3 tools/check_sources.py
+      - name: Restore pinned Lean
+        uses: actions/cache@v4
+        id: lean
+        with:
+          path: ~/lean
+          key: lean-linux-x64-${{ hashFiles('lean-toolchain') }}-v1
+      - name: Install and verify the official Lean release
+        if: steps.lean.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          version="$(cut -d: -f2 lean-toolchain)"
+          archive="lean-${version#v}-linux.tar.zst"
+          curl -fL --retry 4 --retry-all-errors --connect-timeout 30 \
+            "https://github.com/leanprover/lean4/releases/download/$version/$archive" -o "$archive"
+          echo "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d  $archive" | sha256sum -c -
+          mkdir -p "$HOME/lean"
+          tar --zstd -xf "$archive" -C "$HOME/lean" --strip-components=1
+          rm "$archive"
+      - name: Select the pinned toolchain
+        run: |
+          echo "$HOME/lean/bin" >> "$GITHUB_PATH"
+          "$HOME/lean/bin/lean" --version
+      - name: Restore pinned packages
+        uses: actions/cache@v4
+        with:
+          path: .lake/packages
+          key: packages-linux-x64-${{ hashFiles('lean-toolchain', 'lakefile.toml', 'lake-manifest.json') }}-v1
+      - name: Resolve dependencies and fetch the required Mathlib cache
+        run: |
+          set -euo pipefail
+          lake env true
+          git diff --exit-code -- lake-manifest.json
+          mapfile -t roots < <(python3 tools/check_sources.py --mathlib-roots)
+          lake exe cache get "${roots[@]}"
+          git diff --exit-code -- lake-manifest.json
+      - name: Compile every module, run regression tests and audit transitive axioms
+        run: ./verify.sh
