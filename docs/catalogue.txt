@@ -1,0 +1,33 @@
+# Display reference | LaTeX label or local key | Mathematical statement | Lean declarations
+Theorem 1|thm:main|The counterexample, including heredity, strong amalgamation and the size of the witness|mainTheorem treeZero_card
+§2|embeddings|The two symbols and induced embeddings. Tuples may have repeated entries.|Rel Emb Sym Lang encode decode ofFO toFO
+§2|ramsey-degree|An arrow colours embeddings. The degree bound is uniform in the target and number of colours.|EmbeddingSystem.Arrow EmbeddingSystem.arrow_iff_card_image EmbeddingSystem.DegreeLE EmbeddingSystem.Ramsey
+§2|expansions|Labelled expansions, pullbacks and the exact condition on a lifted embedding|Expansion Expansion.Lift Interpretation RelationalExpansion RelationalExpansion.pull_eq_iff RelationalExpansion.Precompact
+§2|degree-bound|A finite number of admissible labels on A bounds its degree in a Ramsey expansion.|Expansion.degreeLE_of_precompactRamsey
+§2|no-expansion|No precompact Ramsey expansion. Finite relational languages are a special case.|noPrecompactExpansion RelationalExpansion.precompact_of_finiteLanguage noFiniteLanguageExpansion
+§3|sec:trees|The pair domain, strict and tied comparisons, and the two triangle rules|Valid Pair before tied TwoMin TwoMax Good FiniteObject
+Observation 2|obs:bounds|Heredity, locality on at most six vertices and the explicit finite obstruction family|Good.of_emb good_iff_sixLocal SmallRel forbidden finiteBounds
+§3|levels|Levels as principal initial segments. The order and its functorial action on embeddings.|lower Level level levelOrder level_le_iff levelMap levelMap_apply levelMap_comp
+§3|templates|Binary words by support, first and last differences, and the full two-tree templates|Side Word Leaf sideLT SplitAt tree T goodTree treeLevels
+Lemma 3|lem:extend|Extend along an embedding, inducing a prescribed increasing map of levels.|levelImage realizes_insert extendWithLevels
+§3|universality|Every finite member embeds into a full template. Conversely every induced substructure belongs to the class.|embedWithLevels embedFull good_iff_template
+Proposition 4|prop:strong|Amalgamate over the specified embeddings without additional identifications.|extendIntoRatAvoid rationalStrongAmalgamation strongAmalgamation FiniteStrongAP
+§4|sec:colour|The colouring on an arbitrary finite ambient structure and the infinite degree of the fixed pair|treeObject pairEmbedding pairObstruction pairInfiniteDegree
+§4|colouring|The dot product modulo m and its pullback along an arbitrary embedding of full templates|wordBit colour pullbackColour imagePosition image_split
+Proposition 5|prop:colours|One red leaf sees all m colours on blue leaves in the copy, for every m ≥ 2.|allColoursOneRow
+§4|growth|A signed rectangle identity forces one member of each paired set of rows to gain a colour.|Suffix palette palette_mono palette_zero mem_palette_top Rectangle pullback_rectangle gainPair fullRow
+§5|sec:conclusion|The explicit rational limit, its age and ultrahomogeneity in the exact first-order language|Limit KLang age_eq rationalExtension limitHomogeneous isFraisseLimit matchEmbeddings matchTuples
+§5|acl|Every point outside a finite parameter set has infinite orbit. Real algebraic closure is trivial.|Orbit infiniteOrbitOutside realAlgebraicClosure trivialAlgebraicClosure
+§5|five-parameters|A nearest leaf and the endpoints of at most two bounding levels determine the one-type.|Nearest SameCut orbit_iff_cut cutWitnesses fiveParameters fiveParameterTypes
+§5|types-models|Agreement on all formulas over at most five of the parameters suffices in every model.|SameTupleType SameTypeOver realizeTupleType transferOrbitBound fiveParameterTypes_models
+§5|vc-minimal|Open and closed balls, sides and singletons form a directed family.|ball sideSet BallFamily directedBalls ballFormula realize_ballFormula BallAtom atomFormula
+§5|boolean|Directed instances with independent parameter tuples and Boolean generation for arbitrary unary formulas in models of the complete theory|ballNormalForm unaryBoolean directedBalls_twoTuples unaryBoolean_models
+§5|transitive|Remember the equivalence classes and orient the comparison by the first pair. Swapping the classes reverses the order.|SwapSym SwapLang SwapRel.reduct SwapRel.recover_reduct swapTree swapReflectionAut swapTransitive
+§5|transitive-age|Six-locality, finite bounds, age and homogeneity of the transitive version|SwapGood swapSixLocal swapFiniteBounds swapAge swapHomogeneous swapIsFraisseLimit
+§5|transitive-expansion|A Ramsey expansion must separate the singleton labels of opposite classes. Recover the named structure on the limit.|swapTypesSeparate swapNamedBySingletonTypes RealizedSingletonLabels swapRecoverLimit
+§5|transitive-degree|A direct colouring obstruction for the transitive version|swapPairObstruction swapInfiniteDegree swapNoExpansion
+§5|transitive-types|The five-parameter bound and trivial real algebraic closure for the transitive version|swapFiveParameters swapFiveParameterTypes_models swapTrivialAlgebraicClosure
+§5.1|arity|Three-local tuple orbits, the pointwise topology and the stabilizer comparison|threeLocal foAutTopology finiteFixBasis TopAutIso.stabilizerSandwich
+§5.1|arity-obstruction|Four blocks witness failure of reconstruction by any homogeneous relational structure of arity at most three.|FourBlocksProperty fourBlocks noTernaryTopIso
+§5.2|averaging|Finite Ramsey for chains and transitivity on embeddings with the same level map|chainRamsey sameLevels_transitive
+Observation 6|obs:convex|The convex Ramsey property. The implication to amenability uses Moore’s theorem externally.|convexRamsey

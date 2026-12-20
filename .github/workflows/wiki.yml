@@ -1,0 +1,69 @@
+name: Publish Wiki
+
+on:
+  workflow_run:
+    workflows: ["Lean CI"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+  gollum:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wiki-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check documentation and prepare Wiki links
+        run: |
+          python3 tools/wiki_docs.py check
+          python3 tools/wiki_docs.py live "$RUNNER_TEMP/pages"
+      - name: Sync managed pages and compare the published files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          remote="https://github.com/${GITHUB_REPOSITORY}.wiki.git"
+          dest="$RUNNER_TEMP/wiki"
+          if ! git ls-remote "$remote" HEAD > "$RUNNER_TEMP/wiki-head" 2> "$RUNNER_TEMP/wiki-error"; then
+            if ! grep -qi 'not found' "$RUNNER_TEMP/wiki-error"; then
+              cat "$RUNNER_TEMP/wiki-error" >&2
+              exit 1
+            fi
+            echo "::notice::The Wiki has no Git repository yet. Save its first Home page to trigger synchronization."
+            echo "Wiki is awaiting initialization. The checked [documentation](https://github.com/$GITHUB_REPOSITORY/tree/main/docs/wiki) is available in the repository." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git clone --depth=1 "$remote" "$dest"
+          cp "$RUNNER_TEMP"/pages/*.md "$dest/"
+          cd "$dest"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.md'
+          if ! git diff --cached --quiet; then
+            git commit -m "Sync two-tree companion for $GITHUB_SHA"
+            git push origin HEAD
+          fi
+          git clone --depth=1 "$remote" "$RUNNER_TEMP/published"
+          for file in "$RUNNER_TEMP"/pages/*.md; do
+            cmp "$file" "$RUNNER_TEMP/published/$(basename "$file")"
+            echo "Verified $(basename "$file")"
+          done
+          echo "Published Wiki revision: $(git -C "$RUNNER_TEMP/published" rev-parse HEAD)"

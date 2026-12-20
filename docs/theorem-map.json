@@ -1,0 +1,1434 @@
+[
+  {
+    "reference": "Theorem 1",
+    "label": "thm:main",
+    "statement": "The counterexample, including heredity, strong amalgamation and the size of the witness",
+    "declarations": [
+      {
+        "name": "TwoTrees.mainTheorem",
+        "file": "TwoTrees/Main.lean",
+        "kind": "theorem",
+        "start": 33,
+        "end": 39,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Main.lean#L33-L39"
+      },
+      {
+        "name": "TwoTrees.treeZero_card",
+        "file": "TwoTrees/Main.lean",
+        "kind": "theorem",
+        "start": 26,
+        "end": 29,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Main.lean#L26-L29"
+      }
+    ]
+  },
+  {
+    "reference": "§2",
+    "label": "embeddings",
+    "statement": "The two symbols and induced embeddings. Tuples may have repeated entries.",
+    "declarations": [
+      {
+        "name": "TwoTrees.Rel",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "structure",
+        "start": 8,
+        "end": 10,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L8-L10"
+      },
+      {
+        "name": "TwoTrees.Emb",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "structure",
+        "start": 12,
+        "end": 14,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L12-L14"
+      },
+      {
+        "name": "TwoTrees.Sym",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "inductive",
+        "start": 7,
+        "end": 9,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L7-L9"
+      },
+      {
+        "name": "TwoTrees.Lang",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 11,
+        "end": 11,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L11-L11"
+      },
+      {
+        "name": "TwoTrees.encode",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 19,
+        "end": 23,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L19-L23"
+      },
+      {
+        "name": "TwoTrees.decode",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 25,
+        "end": 27,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L25-L27"
+      },
+      {
+        "name": "TwoTrees.ofFO",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 63,
+        "end": 73,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L63-L73"
+      },
+      {
+        "name": "TwoTrees.toFO",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 51,
+        "end": 61,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L51-L61"
+      }
+    ]
+  },
+  {
+    "reference": "§2",
+    "label": "ramsey-degree",
+    "statement": "An arrow colours embeddings. The degree bound is uniform in the target and number of colours.",
+    "declarations": [
+      {
+        "name": "TwoTrees.EmbeddingSystem.Arrow",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "def",
+        "start": 24,
+        "end": 26,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L24-L26"
+      },
+      {
+        "name": "TwoTrees.EmbeddingSystem.arrow_iff_card_image",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "theorem",
+        "start": 28,
+        "end": 46,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L28-L46"
+      },
+      {
+        "name": "TwoTrees.EmbeddingSystem.DegreeLE",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "def",
+        "start": 48,
+        "end": 49,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L48-L49"
+      },
+      {
+        "name": "TwoTrees.EmbeddingSystem.Ramsey",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "def",
+        "start": 51,
+        "end": 51,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L51-L51"
+      }
+    ]
+  },
+  {
+    "reference": "§2",
+    "label": "expansions",
+    "statement": "Labelled expansions, pullbacks and the exact condition on a lifted embedding",
+    "declarations": [
+      {
+        "name": "TwoTrees.Expansion",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "structure",
+        "start": 8,
+        "end": 14,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L8-L14"
+      },
+      {
+        "name": "TwoTrees.Expansion.Lift",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "def",
+        "start": 22,
+        "end": 23,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L22-L23"
+      },
+      {
+        "name": "TwoTrees.Interpretation",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "abbrev",
+        "start": 90,
+        "end": 91,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L90-L91"
+      },
+      {
+        "name": "TwoTrees.RelationalExpansion",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "structure",
+        "start": 104,
+        "end": 108,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L104-L108"
+      },
+      {
+        "name": "TwoTrees.RelationalExpansion.pull_eq_iff",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "theorem",
+        "start": 125,
+        "end": 136,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L125-L136"
+      },
+      {
+        "name": "TwoTrees.RelationalExpansion.Precompact",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "def",
+        "start": 138,
+        "end": 138,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L138-L138"
+      }
+    ]
+  },
+  {
+    "reference": "§2",
+    "label": "degree-bound",
+    "statement": "A finite number of admissible labels on A bounds its degree in a Ramsey expansion.",
+    "declarations": [
+      {
+        "name": "TwoTrees.Expansion.degreeLE_of_precompactRamsey",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "theorem",
+        "start": 60,
+        "end": 81,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L60-L81"
+      }
+    ]
+  },
+  {
+    "reference": "§2",
+    "label": "no-expansion",
+    "statement": "No precompact Ramsey expansion. Finite relational languages are a special case.",
+    "declarations": [
+      {
+        "name": "TwoTrees.noPrecompactExpansion",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "theorem",
+        "start": 146,
+        "end": 149,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L146-L149"
+      },
+      {
+        "name": "TwoTrees.RelationalExpansion.precompact_of_finiteLanguage",
+        "file": "TwoTrees/Expansion.lean",
+        "kind": "theorem",
+        "start": 140,
+        "end": 142,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Expansion.lean#L140-L142"
+      },
+      {
+        "name": "TwoTrees.noFiniteLanguageExpansion",
+        "file": "TwoTrees/Main.lean",
+        "kind": "theorem",
+        "start": 42,
+        "end": 44,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Main.lean#L42-L44"
+      }
+    ]
+  },
+  {
+    "reference": "§3",
+    "label": "sec:trees",
+    "statement": "The pair domain, strict and tied comparisons, and the two triangle rules",
+    "declarations": [
+      {
+        "name": "TwoTrees.Valid",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 44,
+        "end": 44,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L44-L44"
+      },
+      {
+        "name": "TwoTrees.Pair",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 45,
+        "end": 45,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L45-L45"
+      },
+      {
+        "name": "TwoTrees.before",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 48,
+        "end": 48,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L48-L48"
+      },
+      {
+        "name": "TwoTrees.tied",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 47,
+        "end": 47,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L47-L47"
+      },
+      {
+        "name": "TwoTrees.TwoMin",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 49,
+        "end": 50,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L49-L50"
+      },
+      {
+        "name": "TwoTrees.TwoMax",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "def",
+        "start": 51,
+        "end": 52,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L51-L52"
+      },
+      {
+        "name": "TwoTrees.Good",
+        "file": "TwoTrees/Basic.lean",
+        "kind": "structure",
+        "start": 54,
+        "end": 64,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Basic.lean#L54-L64"
+      },
+      {
+        "name": "TwoTrees.FiniteObject",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "structure",
+        "start": 67,
+        "end": 71,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L67-L71"
+      }
+    ]
+  },
+  {
+    "reference": "Observation 2",
+    "label": "obs:bounds",
+    "statement": "Heredity, locality on at most six vertices and the explicit finite obstruction family",
+    "declarations": [
+      {
+        "name": "TwoTrees.Good.of_emb",
+        "file": "TwoTrees/Bounds.lean",
+        "kind": "theorem",
+        "start": 20,
+        "end": 38,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Bounds.lean#L20-L38"
+      },
+      {
+        "name": "TwoTrees.good_iff_sixLocal",
+        "file": "TwoTrees/Bounds.lean",
+        "kind": "theorem",
+        "start": 51,
+        "end": 95,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Bounds.lean#L51-L95"
+      },
+      {
+        "name": "TwoTrees.SmallRel",
+        "file": "TwoTrees/Bounds.lean",
+        "kind": "abbrev",
+        "start": 103,
+        "end": 103,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Bounds.lean#L103-L103"
+      },
+      {
+        "name": "TwoTrees.forbidden",
+        "file": "TwoTrees/Bounds.lean",
+        "kind": "def",
+        "start": 106,
+        "end": 109,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Bounds.lean#L106-L109"
+      },
+      {
+        "name": "TwoTrees.finiteBounds",
+        "file": "TwoTrees/Bounds.lean",
+        "kind": "theorem",
+        "start": 115,
+        "end": 133,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Bounds.lean#L115-L133"
+      }
+    ]
+  },
+  {
+    "reference": "§3",
+    "label": "levels",
+    "statement": "Levels as principal initial segments. The order and its functorial action on embeddings.",
+    "declarations": [
+      {
+        "name": "TwoTrees.lower",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "def",
+        "start": 7,
+        "end": 7,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L7-L7"
+      },
+      {
+        "name": "TwoTrees.Level",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "structure",
+        "start": 9,
+        "end": 11,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L9-L11"
+      },
+      {
+        "name": "TwoTrees.level",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "def",
+        "start": 15,
+        "end": 15,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L15-L15"
+      },
+      {
+        "name": "TwoTrees.levelOrder",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "def",
+        "start": 41,
+        "end": 51,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L41-L51"
+      },
+      {
+        "name": "TwoTrees.level_le_iff",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "theorem",
+        "start": 53,
+        "end": 54,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L53-L54"
+      },
+      {
+        "name": "TwoTrees.levelMap",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "def",
+        "start": 59,
+        "end": 67,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L59-L67"
+      },
+      {
+        "name": "TwoTrees.levelMap_apply",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "theorem",
+        "start": 69,
+        "end": 80,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L69-L80"
+      },
+      {
+        "name": "TwoTrees.levelMap_comp",
+        "file": "TwoTrees/Levels.lean",
+        "kind": "theorem",
+        "start": 82,
+        "end": 86,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Levels.lean#L82-L86"
+      }
+    ]
+  },
+  {
+    "reference": "§3",
+    "label": "templates",
+    "statement": "Binary words by support, first and last differences, and the full two-tree templates",
+    "declarations": [
+      {
+        "name": "TwoTrees.Side",
+        "file": "TwoTrees/Words.lean",
+        "kind": "inductive",
+        "start": 7,
+        "end": 7,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L7-L7"
+      },
+      {
+        "name": "TwoTrees.Word",
+        "file": "TwoTrees/Words.lean",
+        "kind": "abbrev",
+        "start": 8,
+        "end": 8,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L8-L8"
+      },
+      {
+        "name": "TwoTrees.Leaf",
+        "file": "TwoTrees/Words.lean",
+        "kind": "abbrev",
+        "start": 9,
+        "end": 9,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L9-L9"
+      },
+      {
+        "name": "TwoTrees.sideLT",
+        "file": "TwoTrees/Words.lean",
+        "kind": "def",
+        "start": 10,
+        "end": 11,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L10-L11"
+      },
+      {
+        "name": "TwoTrees.SplitAt",
+        "file": "TwoTrees/Words.lean",
+        "kind": "def",
+        "start": 14,
+        "end": 15,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L14-L15"
+      },
+      {
+        "name": "TwoTrees.tree",
+        "file": "TwoTrees/Words.lean",
+        "kind": "def",
+        "start": 90,
+        "end": 93,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L90-L93"
+      },
+      {
+        "name": "TwoTrees.T",
+        "file": "TwoTrees/Words.lean",
+        "kind": "abbrev",
+        "start": 95,
+        "end": 95,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L95-L95"
+      },
+      {
+        "name": "TwoTrees.goodTree",
+        "file": "TwoTrees/Words.lean",
+        "kind": "theorem",
+        "start": 146,
+        "end": 212,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L146-L212"
+      },
+      {
+        "name": "TwoTrees.treeLevels",
+        "file": "TwoTrees/Words.lean",
+        "kind": "def",
+        "start": 228,
+        "end": 243,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L228-L243"
+      }
+    ]
+  },
+  {
+    "reference": "Lemma 3",
+    "label": "lem:extend",
+    "statement": "Extend along an embedding, inducing a prescribed increasing map of levels.",
+    "declarations": [
+      {
+        "name": "TwoTrees.levelImage",
+        "file": "TwoTrees/Words.lean",
+        "kind": "def",
+        "start": 245,
+        "end": 247,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Words.lean#L245-L247"
+      },
+      {
+        "name": "TwoTrees.realizes_insert",
+        "file": "TwoTrees/Extend.lean",
+        "kind": "theorem",
+        "start": 73,
+        "end": 139,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Extend.lean#L73-L139"
+      },
+      {
+        "name": "TwoTrees.extendWithLevels",
+        "file": "TwoTrees/Extend.lean",
+        "kind": "theorem",
+        "start": 187,
+        "end": 223,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Extend.lean#L187-L223"
+      }
+    ]
+  },
+  {
+    "reference": "§3",
+    "label": "universality",
+    "statement": "Every finite member embeds into a full template. Conversely every induced substructure belongs to the class.",
+    "declarations": [
+      {
+        "name": "TwoTrees.embedWithLevels",
+        "file": "TwoTrees/Extend.lean",
+        "kind": "theorem",
+        "start": 225,
+        "end": 232,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Extend.lean#L225-L232"
+      },
+      {
+        "name": "TwoTrees.embedFull",
+        "file": "TwoTrees/Extend.lean",
+        "kind": "theorem",
+        "start": 239,
+        "end": 245,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Extend.lean#L239-L245"
+      },
+      {
+        "name": "TwoTrees.good_iff_template",
+        "file": "TwoTrees/Main.lean",
+        "kind": "theorem",
+        "start": 8,
+        "end": 13,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Main.lean#L8-L13"
+      }
+    ]
+  },
+  {
+    "reference": "Proposition 4",
+    "label": "prop:strong",
+    "statement": "Amalgamate over the specified embeddings without additional identifications.",
+    "declarations": [
+      {
+        "name": "TwoTrees.extendIntoRatAvoid",
+        "file": "TwoTrees/OrderExtension.lean",
+        "kind": "theorem",
+        "start": 102,
+        "end": 105,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/OrderExtension.lean#L102-L105"
+      },
+      {
+        "name": "TwoTrees.rationalStrongAmalgamation",
+        "file": "TwoTrees/Amalgam.lean",
+        "kind": "theorem",
+        "start": 109,
+        "end": 157,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Amalgam.lean#L109-L157"
+      },
+      {
+        "name": "TwoTrees.strongAmalgamation",
+        "file": "TwoTrees/Amalgam.lean",
+        "kind": "theorem",
+        "start": 160,
+        "end": 189,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Amalgam.lean#L160-L189"
+      },
+      {
+        "name": "TwoTrees.FiniteStrongAP",
+        "file": "TwoTrees/Main.lean",
+        "kind": "def",
+        "start": 15,
+        "end": 18,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Main.lean#L15-L18"
+      }
+    ]
+  },
+  {
+    "reference": "§4",
+    "label": "sec:colour",
+    "statement": "The colouring on an arbitrary finite ambient structure and the infinite degree of the fixed pair",
+    "declarations": [
+      {
+        "name": "TwoTrees.treeObject",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "def",
+        "start": 86,
+        "end": 86,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L86-L86"
+      },
+      {
+        "name": "TwoTrees.pairEmbedding",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "def",
+        "start": 94,
+        "end": 118,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L94-L118"
+      },
+      {
+        "name": "TwoTrees.pairObstruction",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "theorem",
+        "start": 128,
+        "end": 149,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L128-L149"
+      },
+      {
+        "name": "TwoTrees.pairInfiniteDegree",
+        "file": "TwoTrees/Ramsey.lean",
+        "kind": "theorem",
+        "start": 151,
+        "end": 158,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Ramsey.lean#L151-L158"
+      }
+    ]
+  },
+  {
+    "reference": "§4",
+    "label": "colouring",
+    "statement": "The dot product modulo m and its pullback along an arbitrary embedding of full templates",
+    "declarations": [
+      {
+        "name": "TwoTrees.wordBit",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "def",
+        "start": 46,
+        "end": 47,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L46-L47"
+      },
+      {
+        "name": "TwoTrees.colour",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "def",
+        "start": 49,
+        "end": 50,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L49-L50"
+      },
+      {
+        "name": "TwoTrees.pullbackColour",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "def",
+        "start": 52,
+        "end": 53,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L52-L53"
+      },
+      {
+        "name": "TwoTrees.imagePosition",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "def",
+        "start": 19,
+        "end": 20,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L19-L20"
+      },
+      {
+        "name": "TwoTrees.image_split",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "theorem",
+        "start": 22,
+        "end": 34,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L22-L34"
+      }
+    ]
+  },
+  {
+    "reference": "Proposition 5",
+    "label": "prop:colours",
+    "statement": "One red leaf sees all m colours on blue leaves in the copy, for every m ≥ 2.",
+    "declarations": [
+      {
+        "name": "TwoTrees.allColoursOneRow",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "theorem",
+        "start": 106,
+        "end": 109,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L106-L109"
+      }
+    ]
+  },
+  {
+    "reference": "§4",
+    "label": "growth",
+    "statement": "A signed rectangle identity forces one member of each paired set of rows to gain a colour.",
+    "declarations": [
+      {
+        "name": "TwoTrees.Suffix",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "def",
+        "start": 10,
+        "end": 11,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L10-L11"
+      },
+      {
+        "name": "TwoTrees.palette",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "def",
+        "start": 59,
+        "end": 62,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L59-L62"
+      },
+      {
+        "name": "TwoTrees.palette_mono",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "theorem",
+        "start": 70,
+        "end": 75,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L70-L75"
+      },
+      {
+        "name": "TwoTrees.palette_zero",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "theorem",
+        "start": 77,
+        "end": 86,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L77-L86"
+      },
+      {
+        "name": "TwoTrees.mem_palette_top",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "theorem",
+        "start": 88,
+        "end": 96,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L88-L96"
+      },
+      {
+        "name": "TwoTrees.Rectangle",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "def",
+        "start": 98,
+        "end": 101,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L98-L101"
+      },
+      {
+        "name": "TwoTrees.pullback_rectangle",
+        "file": "TwoTrees/Colour.lean",
+        "kind": "theorem",
+        "start": 64,
+        "end": 104,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Colour.lean#L64-L104"
+      },
+      {
+        "name": "TwoTrees.gainPair",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "theorem",
+        "start": 116,
+        "end": 144,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L116-L144"
+      },
+      {
+        "name": "TwoTrees.fullRow",
+        "file": "TwoTrees/Palette.lean",
+        "kind": "theorem",
+        "start": 173,
+        "end": 218,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Palette.lean#L173-L218"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "sec:conclusion",
+    "statement": "The explicit rational limit, its age and ultrahomogeneity in the exact first-order language",
+    "declarations": [
+      {
+        "name": "TwoTrees.Limit",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "abbrev",
+        "start": 107,
+        "end": 107,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L107-L107"
+      },
+      {
+        "name": "TwoTrees.KLang",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "def",
+        "start": 113,
+        "end": 114,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L113-L114"
+      },
+      {
+        "name": "TwoTrees.age_eq",
+        "file": "TwoTrees/FirstOrder.lean",
+        "kind": "theorem",
+        "start": 116,
+        "end": 126,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FirstOrder.lean#L116-L126"
+      },
+      {
+        "name": "TwoTrees.rationalExtension",
+        "file": "TwoTrees/Limit.lean",
+        "kind": "theorem",
+        "start": 8,
+        "end": 16,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Limit.lean#L8-L16"
+      },
+      {
+        "name": "TwoTrees.limitHomogeneous",
+        "file": "TwoTrees/Limit.lean",
+        "kind": "theorem",
+        "start": 18,
+        "end": 34,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Limit.lean#L18-L34"
+      },
+      {
+        "name": "TwoTrees.isFraisseLimit",
+        "file": "TwoTrees/Limit.lean",
+        "kind": "theorem",
+        "start": 36,
+        "end": 37,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Limit.lean#L36-L37"
+      },
+      {
+        "name": "TwoTrees.matchEmbeddings",
+        "file": "TwoTrees/Limit.lean",
+        "kind": "theorem",
+        "start": 49,
+        "end": 62,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Limit.lean#L49-L62"
+      },
+      {
+        "name": "TwoTrees.matchTuples",
+        "file": "TwoTrees/Limit.lean",
+        "kind": "theorem",
+        "start": 64,
+        "end": 98,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Limit.lean#L64-L98"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "acl",
+    "statement": "Every point outside a finite parameter set has infinite orbit. Real algebraic closure is trivial.",
+    "declarations": [
+      {
+        "name": "TwoTrees.Orbit",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "def",
+        "start": 6,
+        "end": 7,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L6-L7"
+      },
+      {
+        "name": "TwoTrees.infiniteOrbitOutside",
+        "file": "TwoTrees/AlgebraicClosure.lean",
+        "kind": "theorem",
+        "start": 35,
+        "end": 69,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/AlgebraicClosure.lean#L35-L69"
+      },
+      {
+        "name": "TwoTrees.realAlgebraicClosure",
+        "file": "TwoTrees/AlgebraicClosure.lean",
+        "kind": "def",
+        "start": 100,
+        "end": 102,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/AlgebraicClosure.lean#L100-L102"
+      },
+      {
+        "name": "TwoTrees.trivialAlgebraicClosure",
+        "file": "TwoTrees/AlgebraicClosure.lean",
+        "kind": "theorem",
+        "start": 104,
+        "end": 122,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/AlgebraicClosure.lean#L104-L122"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "five-parameters",
+    "statement": "A nearest leaf and the endpoints of at most two bounding levels determine the one-type.",
+    "declarations": [
+      {
+        "name": "TwoTrees.Nearest",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "def",
+        "start": 58,
+        "end": 59,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L58-L59"
+      },
+      {
+        "name": "TwoTrees.SameCut",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "def",
+        "start": 43,
+        "end": 44,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L43-L44"
+      },
+      {
+        "name": "TwoTrees.orbit_iff_cut",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "theorem",
+        "start": 126,
+        "end": 215,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L126-L215"
+      },
+      {
+        "name": "TwoTrees.cutWitnesses",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "theorem",
+        "start": 258,
+        "end": 305,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L258-L305"
+      },
+      {
+        "name": "TwoTrees.fiveParameters",
+        "file": "TwoTrees/Orbits.lean",
+        "kind": "theorem",
+        "start": 331,
+        "end": 364,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Orbits.lean#L331-L364"
+      },
+      {
+        "name": "TwoTrees.fiveParameterTypes",
+        "file": "TwoTrees/Types.lean",
+        "kind": "theorem",
+        "start": 24,
+        "end": 33,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Types.lean#L24-L33"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "types-models",
+    "statement": "Agreement on all formulas over at most five of the parameters suffices in every model.",
+    "declarations": [
+      {
+        "name": "TwoTrees.SameTupleType",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "def",
+        "start": 16,
+        "end": 18,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L16-L18"
+      },
+      {
+        "name": "TwoTrees.SameTypeOver",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "def",
+        "start": 101,
+        "end": 104,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L101-L104"
+      },
+      {
+        "name": "TwoTrees.realizeTupleType",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "theorem",
+        "start": 63,
+        "end": 97,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L63-L97"
+      },
+      {
+        "name": "TwoTrees.transferOrbitBound",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "theorem",
+        "start": 106,
+        "end": 168,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L106-L168"
+      },
+      {
+        "name": "TwoTrees.fiveParameterTypes_models",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "theorem",
+        "start": 196,
+        "end": 203,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L196-L203"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "vc-minimal",
+    "statement": "Open and closed balls, sides and singletons form a directed family.",
+    "declarations": [
+      {
+        "name": "TwoTrees.ball",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "def",
+        "start": 11,
+        "end": 12,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L11-L12"
+      },
+      {
+        "name": "TwoTrees.sideSet",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "def",
+        "start": 14,
+        "end": 14,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L14-L14"
+      },
+      {
+        "name": "TwoTrees.BallFamily",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "inductive",
+        "start": 51,
+        "end": 55,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L51-L55"
+      },
+      {
+        "name": "TwoTrees.directedBalls",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "theorem",
+        "start": 57,
+        "end": 78,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L57-L78"
+      },
+      {
+        "name": "TwoTrees.ballFormula",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "def",
+        "start": 156,
+        "end": 162,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L156-L162"
+      },
+      {
+        "name": "TwoTrees.realize_ballFormula",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "theorem",
+        "start": 164,
+        "end": 185,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L164-L185"
+      },
+      {
+        "name": "TwoTrees.BallAtom",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "inductive",
+        "start": 189,
+        "end": 193,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L189-L193"
+      },
+      {
+        "name": "TwoTrees.atomFormula",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "def",
+        "start": 195,
+        "end": 198,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L195-L198"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "boolean",
+    "statement": "Directed instances with independent parameter tuples and Boolean generation for arbitrary unary formulas in models of the complete theory",
+    "declarations": [
+      {
+        "name": "TwoTrees.ballNormalForm",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "def",
+        "start": 301,
+        "end": 303,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L301-L303"
+      },
+      {
+        "name": "TwoTrees.unaryBoolean",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "theorem",
+        "start": 328,
+        "end": 340,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L328-L340"
+      },
+      {
+        "name": "TwoTrees.directedBalls_twoTuples",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "theorem",
+        "start": 446,
+        "end": 485,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L446-L485"
+      },
+      {
+        "name": "TwoTrees.unaryBoolean_models",
+        "file": "TwoTrees/Balls.lean",
+        "kind": "theorem",
+        "start": 430,
+        "end": 442,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Balls.lean#L430-L442"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "transitive",
+    "statement": "Remember the equivalence classes and orient the comparison by the first pair. Swapping the classes reverses the order.",
+    "declarations": [
+      {
+        "name": "TwoTrees.SwapSym",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "inductive",
+        "start": 10,
+        "end": 13,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L10-L13"
+      },
+      {
+        "name": "TwoTrees.SwapLang",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "def",
+        "start": 15,
+        "end": 15,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L15-L15"
+      },
+      {
+        "name": "TwoTrees.SwapRel.reduct",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "def",
+        "start": 76,
+        "end": 81,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L76-L81"
+      },
+      {
+        "name": "TwoTrees.SwapRel.recover_reduct",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 88,
+        "end": 105,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L88-L105"
+      },
+      {
+        "name": "TwoTrees.swapTree",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "abbrev",
+        "start": 291,
+        "end": 291,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L291-L291"
+      },
+      {
+        "name": "TwoTrees.swapReflectionAut",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "def",
+        "start": 749,
+        "end": 752,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L749-L752"
+      },
+      {
+        "name": "TwoTrees.swapTransitive",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 805,
+        "end": 813,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L805-L813"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "transitive-age",
+    "statement": "Six-locality, finite bounds, age and homogeneity of the transitive version",
+    "declarations": [
+      {
+        "name": "TwoTrees.SwapGood",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "def",
+        "start": 350,
+        "end": 351,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L350-L351"
+      },
+      {
+        "name": "TwoTrees.swapSixLocal",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 548,
+        "end": 578,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L548-L578"
+      },
+      {
+        "name": "TwoTrees.swapFiniteBounds",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 599,
+        "end": 625,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L599-L625"
+      },
+      {
+        "name": "TwoTrees.swapAge",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 818,
+        "end": 829,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L818-L829"
+      },
+      {
+        "name": "TwoTrees.swapHomogeneous",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 796,
+        "end": 803,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L796-L803"
+      },
+      {
+        "name": "TwoTrees.swapIsFraisseLimit",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 831,
+        "end": 832,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L831-L832"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "transitive-expansion",
+    "statement": "A Ramsey expansion must separate the singleton labels of opposite classes. Recover the named structure on the limit.",
+    "declarations": [
+      {
+        "name": "TwoTrees.swapTypesSeparate",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 628,
+        "end": 652,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L628-L652"
+      },
+      {
+        "name": "TwoTrees.swapNamedBySingletonTypes",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 961,
+        "end": 975,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L961-L975"
+      },
+      {
+        "name": "TwoTrees.RealizedSingletonLabels",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "def",
+        "start": 983,
+        "end": 986,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L983-L986"
+      },
+      {
+        "name": "TwoTrees.swapRecoverLimit",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 990,
+        "end": 1011,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L990-L1011"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "transitive-degree",
+    "statement": "A direct colouring obstruction for the transitive version",
+    "declarations": [
+      {
+        "name": "TwoTrees.swapPairObstruction",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 436,
+        "end": 446,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L436-L446"
+      },
+      {
+        "name": "TwoTrees.swapInfiniteDegree",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 448,
+        "end": 455,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L448-L455"
+      },
+      {
+        "name": "TwoTrees.swapNoExpansion",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 457,
+        "end": 460,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L457-L460"
+      }
+    ]
+  },
+  {
+    "reference": "§5",
+    "label": "transitive-types",
+    "statement": "The five-parameter bound and trivial real algebraic closure for the transitive version",
+    "declarations": [
+      {
+        "name": "TwoTrees.swapFiveParameters",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 863,
+        "end": 880,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L863-L880"
+      },
+      {
+        "name": "TwoTrees.swapFiveParameterTypes_models",
+        "file": "TwoTrees/ModelTypes.lean",
+        "kind": "theorem",
+        "start": 205,
+        "end": 212,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ModelTypes.lean#L205-L212"
+      },
+      {
+        "name": "TwoTrees.swapTrivialAlgebraicClosure",
+        "file": "TwoTrees/Swap.lean",
+        "kind": "theorem",
+        "start": 891,
+        "end": 924,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Swap.lean#L891-L924"
+      }
+    ]
+  },
+  {
+    "reference": "§5.1",
+    "label": "arity",
+    "statement": "Three-local tuple orbits, the pointwise topology and the stabilizer comparison",
+    "declarations": [
+      {
+        "name": "TwoTrees.threeLocal",
+        "file": "TwoTrees/ArityBase.lean",
+        "kind": "theorem",
+        "start": 41,
+        "end": 59,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/ArityBase.lean#L41-L59"
+      },
+      {
+        "name": "TwoTrees.foAutTopology",
+        "file": "TwoTrees/Stabilizers.lean",
+        "kind": "def",
+        "start": 10,
+        "end": 13,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Stabilizers.lean#L10-L13"
+      },
+      {
+        "name": "TwoTrees.finiteFixBasis",
+        "file": "TwoTrees/Stabilizers.lean",
+        "kind": "theorem",
+        "start": 30,
+        "end": 65,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Stabilizers.lean#L30-L65"
+      },
+      {
+        "name": "TwoTrees.TopAutIso.stabilizerSandwich",
+        "file": "TwoTrees/Stabilizers.lean",
+        "kind": "theorem",
+        "start": 106,
+        "end": 126,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Stabilizers.lean#L106-L126"
+      }
+    ]
+  },
+  {
+    "reference": "§5.1",
+    "label": "arity-obstruction",
+    "statement": "Four blocks witness failure of reconstruction by any homogeneous relational structure of arity at most three.",
+    "declarations": [
+      {
+        "name": "TwoTrees.FourBlocksProperty",
+        "file": "TwoTrees/Arity.lean",
+        "kind": "def",
+        "start": 8,
+        "end": 13,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Arity.lean#L8-L13"
+      },
+      {
+        "name": "TwoTrees.fourBlocks",
+        "file": "TwoTrees/FourBlocks.lean",
+        "kind": "theorem",
+        "start": 450,
+        "end": 505,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FourBlocks.lean#L450-L505"
+      },
+      {
+        "name": "TwoTrees.noTernaryTopIso",
+        "file": "TwoTrees/Arity.lean",
+        "kind": "theorem",
+        "start": 80,
+        "end": 84,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Arity.lean#L80-L84"
+      }
+    ]
+  },
+  {
+    "reference": "§5.2",
+    "label": "averaging",
+    "statement": "Finite Ramsey for chains and transitivity on embeddings with the same level map",
+    "declarations": [
+      {
+        "name": "TwoTrees.chainRamsey",
+        "file": "TwoTrees/FiniteRamsey.lean",
+        "kind": "theorem",
+        "start": 103,
+        "end": 140,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/FiniteRamsey.lean#L103-L140"
+      },
+      {
+        "name": "TwoTrees.sameLevels_transitive",
+        "file": "TwoTrees/Convex.lean",
+        "kind": "theorem",
+        "start": 13,
+        "end": 18,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Convex.lean#L13-L18"
+      }
+    ]
+  },
+  {
+    "reference": "Observation 6",
+    "label": "obs:convex",
+    "statement": "The convex Ramsey property. The implication to amenability uses Moore’s theorem externally.",
+    "declarations": [
+      {
+        "name": "TwoTrees.convexRamsey",
+        "file": "TwoTrees/Convex.lean",
+        "kind": "theorem",
+        "start": 88,
+        "end": 173,
+        "url": "https://github.com/shulda/ramsey_counterexample_lean/blob/main/TwoTrees/Convex.lean#L88-L173"
+      }
+    ]
+  }
+]
